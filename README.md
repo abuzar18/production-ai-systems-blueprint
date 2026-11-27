@@ -150,6 +150,12 @@ This is a **reference implementation** built with synthetic examples. It contain
 - [LinkedIn](https://www.linkedin.com/in/abuzar-zulfiqar/)
 - [Upwork](https://www.upwork.com/freelancers/abuzarz4)
 
+## Related writing
+
+- [Five Ways an Unreviewed AI Architecture Breaks in Production](https://abuzar18.github.io/blog/ai-architecture-review-failure-modes/): the failure modes these patterns guard against
+- [From 126 Seconds to 4](https://abuzar18.github.io/blog/126-seconds-to-4-postgres-lambda-sqs/): indexes, queues, pooling and idempotent retries on AWS
+- [production-ai-notes](https://github.com/abuzar18/production-ai-notes): runnable scripts behind the numbers in my writing
+
 ## License
 
 MIT
